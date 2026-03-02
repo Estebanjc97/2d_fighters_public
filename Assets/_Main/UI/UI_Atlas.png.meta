@@ -1,0 +1,331 @@
+fileFormatVersion: 2
+guid: a62772a884c193e45ad55547f156d707
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7674825515897469759
+    second: UI_Atlas_0
+  - first:
+      213: 6705234550388297454
+    second: UI_Atlas_1
+  - first:
+      213: 2319559903630699111
+    second: UI_Atlas_2
+  - first:
+      213: 4762703811964850140
+    second: UI_Atlas_3
+  - first:
+      213: 5759853350487329196
+    second: UI_Atlas_4
+  - first:
+      213: 6067959639239617809
+    second: UI_Atlas_5
+  - first:
+      213: -7405591805192510831
+    second: UI_Atlas_6
+  - first:
+      213: 6876581839561220008
+    second: UI_Atlas_7
+  - first:
+      213: -5732831613066410305
+    second: UI_Atlas_8
+  - first:
+      213: 1730207275420213454
+    second: UI_Atlas_9
+  - first:
+      213: 9169302812622797714
+    second: UI_Atlas_10
+  - first:
+      213: -2686915022738845234
+    second: UI_Atlas_11
+  - first:
+      213: -5662331205049777189
+    second: UI_Atlas_12
+  - first:
+      213: -4499889456890908193
+    second: UI_Atlas_13
+  - first:
+      213: 6638937808726883580
+    second: UI_Atlas_14
+  - first:
+      213: -2881641091924889948
+    second: UI_Atlas_15
+  - first:
+      213: 4989955741287505325
+    second: UI_Atlas_16
+  - first:
+      213: 2759328271378515623
+    second: UI_Atlas_17
+  - first:
+      213: 7624517014378302646
+    second: UI_Atlas_18
+  - first:
+      213: 8480756698261111766
+    second: UI_Atlas_19
+  - first:
+      213: 2301828255762262007
+    second: UI_Atlas_20
+  - first:
+      213: -7685961726424631194
+    second: UI_Atlas_21
+  - first:
+      213: 4397480965756162332
+    second: UI_Atlas_22
+  - first:
+      213: -6376593061876419488
+    second: UI_Atlas_23
+  - first:
+      213: 805941321548132055
+    second: UI_Atlas_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1685
+        width: 414
+        height: 364
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b3f58b358ef3f70800000000000000
+      internalID: 9169302812622797714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1696
+        width: 413
+        height: 327
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd30662f4cb5b61b0800000000000000
+      internalID: -5662331205049777189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1310
+        width: 217
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcc0f104d9bfc960800000000000000
+      internalID: 7624517014378302646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1304
+        width: 283
+        height: 320
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7aaae5a9cb1ff10800000000000000
+      internalID: 2301828255762262007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 252baf6db424fea4cb35e9a82f9bae98
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UI_Atlas_0: -7674825515897469759
+      UI_Atlas_1: 6705234550388297454
+      UI_Atlas_10: 9169302812622797714
+      UI_Atlas_11: -2686915022738845234
+      UI_Atlas_12: -5662331205049777189
+      UI_Atlas_13: -4499889456890908193
+      UI_Atlas_14: 6638937808726883580
+      UI_Atlas_15: -2881641091924889948
+      UI_Atlas_16: 4989955741287505325
+      UI_Atlas_17: 2759328271378515623
+      UI_Atlas_18: 7624517014378302646
+      UI_Atlas_19: 8480756698261111766
+      UI_Atlas_2: 2319559903630699111
+      UI_Atlas_20: 2301828255762262007
+      UI_Atlas_21: -7685961726424631194
+      UI_Atlas_22: 4397480965756162332
+      UI_Atlas_23: -6376593061876419488
+      UI_Atlas_24: 805941321548132055
+      UI_Atlas_3: 4762703811964850140
+      UI_Atlas_4: 5759853350487329196
+      UI_Atlas_5: 6067959639239617809
+      UI_Atlas_6: -7405591805192510831
+      UI_Atlas_7: 6876581839561220008
+      UI_Atlas_8: -5732831613066410305
+      UI_Atlas_9: 1730207275420213454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
